@@ -50,19 +50,11 @@ Feel free to modify these installation steps based on the specific requirements 
 
 EfficientNet
 
-## Contributing
-
-Encourage users and developers to contribute to the project by providing guidelines for contributing, such as reporting issues, suggesting improvements, or submitting pull requests. Include information on how to set up the development environment and any coding conventions or guidelines to follow.
-
 ## Contributors
 
 - [Park Minseok](https://github.com/pogihae)
 - [Contributor 2](https://github.com/contributor2)
 - [Contributor 3](https://github.com/contributor3)
-
-## Edit this Page
-
-Encourage users to contribute or edit the wiki page to provide feedback or additional information. For example:
 
 This wiki page is open to contributions. If you have any suggestions, improvements, or would like to add more information, feel free to edit this page on GitHub.
 
