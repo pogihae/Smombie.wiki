@@ -39,22 +39,24 @@ Feel free to modify these installation steps based on the specific requirements 
 
 ## Usage
 
+| Press Start | Just Walk! |
+|----------|----------|
+| <img src="https://github.com/pogihae/Smombie/assets/76048647/a1ac532a-6ccc-4a19-8a93-9d3bb0e54bc4" alt="Image" width="200" height="360" /> | <img src="https://user-images.githubusercontent.com/76048647/236119168-647fa600-6a6b-40f7-84b9-d629b8288438.gif" alt="Image" width="200" height="360" /> |
+
+
+> Note: Provided app is only available in Gachon University. You must train your own data.
 
 ## CNN Model
 
-Describe the Convolutional Neural Network (CNN) model used in the app for detecting walking patterns. Explain the architecture, input/output, and any training or pre-processing steps involved. You can include diagrams or code snippets to illustrate the model's structure.
+EfficientNet
 
 ## Contributing
 
 Encourage users and developers to contribute to the project by providing guidelines for contributing, such as reporting issues, suggesting improvements, or submitting pull requests. Include information on how to set up the development environment and any coding conventions or guidelines to follow.
 
-## References
-
-List any references or external resources that were used to develop the Smombie Android App. Include links to relevant papers, articles, libraries, or frameworks.
-
 ## Contributors
 
-- [Contributor 1](https://github.com/contributor1)
+- [Park Minseok](https://github.com/pogihae)
 - [Contributor 2](https://github.com/contributor2)
 - [Contributor 3](https://github.com/contributor3)
 
