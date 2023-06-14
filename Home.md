@@ -93,6 +93,14 @@ When you run the code after modifying list_lr, list_mo, and list_op, it will lea
 
 You don't have to think about the overfitting problem because early cutting is already applied to that code
 
+### ONNX export
+
+Call the export_onnx function with the name of the weight file to be converted to ONNX as a parameter. (It is normally commented out) 
+
+```python.py
+#example
+export_onnx("example.pt")
+```
 
 ## Contributors
 
