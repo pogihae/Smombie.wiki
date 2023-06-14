@@ -116,9 +116,9 @@ It will convert that model to ONNX form and test that it has been converted corr
 ## Contributors
 
 - [Minseok Park](https://github.com/pogihae)
-- [Seongguk Kim](https://github.com/kjk7212)
-- [Contributor 3](https://github.com/contributor3)
-- [Contributor 4](https://github.com/contributor4)
+- [Seongguk Kim](https://github.com/kjk7212)
+- [Jaewon Kim](https://github.com/contributor3)
+- [Jangwon Seo](https://github.com/contributor4)
 
 This wiki page is open to contributions. If you have any suggestions, improvements, or would like to add more information, feel free to edit this page on GitHub.
 
