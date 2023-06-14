@@ -93,15 +93,25 @@ When you run the code after modifying list_lr, list_mo, and list_op, it will lea
 >We recommend trying multiple combinations at low epochs, getting the best combination, and then proceeding with high epoch training with that combination alone.
 
 You don't have to think about the overfitting problem because early cutting is already applied to that code
+### Test model
+
+```python.py
+#example
+test_and_visualize_model("example.pt")
+```
+Call the test_and_visualize_model function with the name of the weight file to be tested as a parameter. (It is normally commented out) 
+
+It shows you the test results of that model and visualizes what's right and what's wrong.
 
 ### ONNX export
-
-Call the export_onnx function with the name of the weight file to be converted to ONNX as a parameter. (It is normally commented out) 
 
 ```python.py
 #example
 export_onnx("example.pt")
 ```
+Call the export_onnx function with the name of the weight file to be converted to ONNX as a parameter. (It is normally commented out) 
+
+It will convert that model to ONNX form and test that it has been converted correctly.
 
 ## Contributors
 
