@@ -10,7 +10,8 @@ The Smombie Android App is designed to help users detect and track their walking
 - [Installation](#installation)
 - [Usage](#usage)
 - [CNN Model](#cnn-model)
-- [Contributing](#contributing)
+- [How To Train](#how-to-train)
+- [Contributors](#contributors)
 - [References](#references)
 
 ## App Overview
