@@ -54,24 +54,52 @@ The code for training the model that goes into our app is train.py in the model 
 If you want to improve this app for your local region, we recommend fine-tuning the model with your own data.
 Exporting and validating to ONNX is also included, so it's just a matter of collecting data and tweaking a few variables.
 
-# How to train?
+## How to train?
 
-Prepare your data
+### Prepare your data
 
-Create a folder in the rootpath to hold the data. Create three folders with subfolders: tests, train, and vaild, 
+Create a folder in the rootpath to hold the data. Create three folders with subfolders: tests, train, and vaild,
+
 and inside each folder create five folders: crosswalk, door, road, sidework, and stair, and put the data in them. 
-There is an example in *sampleDataset.zip. 
+
+*There is an example in sampleDataset.zip. 
+
 We also recommend a ratio of train:tests:vaild of 7:2:2.
-The rootpath is defined as "./data/project/", which can be changed if desired.
 
+>The rootpath is defined as "./data/project/", which can be changed if desired.
+>
+>In this code, the train dataset is agumentaioned by applying RandomResizedCrop, RandomHorizontalFlip, and Normalize. Add or modify more if you like
 
+### Train/Hyperparameter tuning
+
+Modify your train.py and run it.
+
+You don't need to modify much. You just need to modify the list of hyperparameters for hyperparameter tuning.
+
+This is a list of the three hyperparameters supported by our code.
+
+```python.py
+#example
+list_lr = [0.01, 0.005, 0.001]   #list of learning late
+list_mo = [0.99, 0.95, 0.9]      #list of momentum 
+list_op = ["sgd", "nag","adam"]  #list of operators
+
+num_epochs = 300
+```
+
+When you run the code after modifying list_lr, list_mo, and list_op, it will learn all the hyperparameter combinations in the list above for a given num_of_epochs and display them in order of accuracy.
+
+>We recommend trying multiple combinations at low epochs, getting the best combination, and then proceeding with high epoch training with that combination alone.
+
+You don't have to think about the overfitting problem because early cutting is already applied to that code
 
 
 ## Contributors
 
-- [Park Minseok](https://github.com/pogihae)
-- [Contributor 2](https://github.com/contributor2)
+- [Minseok Park](https://github.com/pogihae)
+- [Seongguk Kim](https://github.com/kjk7212)
 - [Contributor 3](https://github.com/contributor3)
+- [Contributor 4](https://github.com/contributor4)
 
 This wiki page is open to contributions. If you have any suggestions, improvements, or would like to add more information, feel free to edit this page on GitHub.
 
