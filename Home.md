@@ -54,6 +54,7 @@ EfficientNetb0
 The code for training the model that goes into our app is [train.py](https://github.com/pogihae/Smombie/blob/master/model/train.py) in the model folder. 
 If you want to improve this app for your local region, we recommend fine-tuning the model with your own data.
 Exporting and validating to ONNX is also included, so it's just a matter of collecting data and tweaking a few variables.
+>This code was written in python 3.7, torch 1.13.1, and cuda 11.6
 
 ## How to train?
 >During the train process, a visualization will be output to help you learn.
@@ -74,7 +75,7 @@ We also recommend a ratio of train:tests:vaild of 7:2:2.
 
 ### Train/Hyperparameter tuning
 
-Modify your train.py and run it.
+Modify your [train.py](https://github.com/pogihae/Smombie/blob/master/model/train.py) and run it.
 
 You don't need to modify much. You just need to modify the list of hyperparameters for hyperparameter tuning.
 
@@ -82,12 +83,17 @@ This is a list of the three hyperparameters supported by our code.
 
 ```python.py
 #example
-list_lr = [0.01, 0.005, 0.001]   #list of learning late
-list_mo = [0.99, 0.95, 0.9]      #list of momentum 
-list_op = ["sgd", "nag","adam"]  #list of operators
+list_lr = [0.01, 0.005, 0.001]                     #list of learning late
+list_mo = [0.99, 0.95, 0.9]                        #list of momentum 
+list_op = ["sgd","adam","adamw","nadam","radam"]   #list of operators
+
+freeze_layer = False #Freeze all layers except FC when set to true
 
 num_epochs = 300
 ```
+>We only support five: SGD, Adam, AdamW, NAdam, and RAdam.   If you enter a different optimizer, it will be ignored and trained with SGD.
+
+freeze_layer is a variable that determines whether to freeze layers other than FC to prevent them from being trained. It defaults to false and trains all layers.
 
 When you run the code after modifying list_lr, list_mo, and list_op, it will learn all the hyperparameter combinations in the list above for a given num_of_epochs and display them in order of accuracy.
 
