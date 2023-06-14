@@ -48,7 +48,24 @@ Feel free to modify these installation steps based on the specific requirements 
 
 ## CNN Model
 
-EfficientNet
+EfficientNetb0
+
+The code for training the model that goes into our app is train.py in the model folder. 
+If you want to improve this app for your local region, we recommend fine-tuning the model with your own data.
+Exporting and validating to ONNX is also included, so it's just a matter of collecting data and tweaking a few variables.
+
+# How to train?
+
+Prepare your data
+
+Create a folder in the rootpath to hold the data. Create three folders with subfolders: tests, train, and vaild, 
+and inside each folder create five folders: crosswalk, door, road, sidework, and stair, and put the data in them. 
+There is an example in *sampleDataset.zip. 
+We also recommend a ratio of train:tests:vaild of 7:2:2.
+The rootpath is defined as "./data/project/", which can be changed if desired.
+
+
+
 
 ## Contributors
 
