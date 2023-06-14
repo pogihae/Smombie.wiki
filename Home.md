@@ -55,6 +55,7 @@ If you want to improve this app for your local region, we recommend fine-tuning 
 Exporting and validating to ONNX is also included, so it's just a matter of collecting data and tweaking a few variables.
 
 ## How to train?
+>During the train process, a visualization will be output to help you learn.
 
 ### Prepare your data
 
