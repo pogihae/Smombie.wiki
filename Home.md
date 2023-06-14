@@ -50,7 +50,7 @@ Feel free to modify these installation steps based on the specific requirements 
 
 EfficientNetb0
 
-The code for training the model that goes into our app is train.py in the model folder. 
+The code for training the model that goes into our app is [train.py](https://github.com/pogihae/Smombie/blob/master/model/train.py) in the model folder. 
 If you want to improve this app for your local region, we recommend fine-tuning the model with your own data.
 Exporting and validating to ONNX is also included, so it's just a matter of collecting data and tweaking a few variables.
 
